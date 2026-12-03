@@ -1,0 +1,46 @@
+<?php
+
+return [
+    'after' => ':attribute harus setelah :date.',
+    'array' => ':attribute harus berupa daftar.',
+    'boolean' => ':attribute harus benar atau salah.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'current_password' => 'Kata sandi saat ini salah.',
+    'date' => ':attribute bukan tanggal yang valid.',
+    'different' => ':attribute harus berbeda dengan :other.',
+    'email' => ':attribute harus alamat email yang valid.',
+    'exists' => ':attribute tidak ditemukan.',
+    'file' => ':attribute harus berupa file.',
+    'image' => ':attribute harus berupa gambar.',
+    'in' => ':attribute tidak valid.',
+    'integer' => ':attribute harus bilangan bulat.',
+    'max' => [
+        'array' => ':attribute maksimal :max item.',
+        'file' => ':attribute maksimal :max KB.',
+        'numeric' => ':attribute maksimal :max.',
+        'string' => ':attribute maksimal :max karakter.',
+    ],
+    'mimes' => ':attribute harus berformat: :values.',
+    'min' => [
+        'array' => ':attribute minimal :min item.',
+        'file' => ':attribute minimal :min KB.',
+        'numeric' => ':attribute minimal :min.',
+        'string' => ':attribute minimal :min karakter.',
+    ],
+    'numeric' => ':attribute harus berupa angka.',
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'unique' => ':attribute sudah digunakan.',
+    'url' => ':attribute harus URL yang valid (diawali https://).',
+    'uploaded' => ':attribute gagal diunggah.',
+
+    'attributes' => [
+        'name' => 'nama', 'email' => 'email', 'password' => 'kata sandi', 'current_password' => 'kata sandi saat ini',
+        'password_delete' => 'kata sandi', 'role' => 'peran', 'title' => 'judul', 'body' => 'isi', 'link' => 'tautan',
+        'attachment' => 'lampiran', 'due_at' => 'tenggat', 'max_score' => 'nilai maksimal', 'score' => 'nilai',
+        'feedback' => 'komentar', 'code' => 'kode kelas', 'subject' => 'mata pelajaran', 'description' => 'deskripsi',
+        'duration_minutes' => 'durasi', 'opens_at' => 'waktu dibuka', 'closes_at' => 'waktu ditutup',
+        'max_warnings' => 'batas peringatan', 'snapshot_interval_seconds' => 'interval foto', 'text' => 'pertanyaan',
+        'points' => 'poin', 'file' => 'file', 'avatar' => 'foto profil', 'phone' => 'nomor HP', 'institution' => 'sekolah/instansi',
+    ],
+];
